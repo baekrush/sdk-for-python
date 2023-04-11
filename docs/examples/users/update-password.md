@@ -11,4 +11,4 @@ client = Client()
 
 users = Users(client)
 
-result = users.update_password('[USER_ID]', 'password')
+result = users.update_password('[USER_ID]', '')
