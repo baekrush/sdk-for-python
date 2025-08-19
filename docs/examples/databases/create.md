@@ -11,5 +11,6 @@ databases = Databases(client)
 result = databases.create(
     database_id = '<DATABASE_ID>',
     name = '<NAME>',
-    enabled = False # optional
+    enabled = False, # optional
+    type = .TABLESDB # optional
 )
